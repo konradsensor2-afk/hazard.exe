@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+config.json
+state_*.json
+state.json
+transakcje*.csv
+instruments.json
+.venv/
+.idea/
+.vscode/
+dist/
+build/
+*.spec
+.env
